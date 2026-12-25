@@ -88,3 +88,5 @@ normal operation, because the documented rollback path still needs it.
 
 For the build, deploy, rollback, data, secret, and verification path, read
 [Deploy Hiking Food](docs/deployment.md). Do not use a direct deployment script.
+
+<!-- deploy pipeline check 2026-12-24 -->
