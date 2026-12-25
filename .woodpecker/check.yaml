@@ -3,9 +3,9 @@ when:
   - event: push
     branch: main
 
-# Uses no secret, so an agent with location=cloud can run it.
+# Every workflow runs on beebaby; pull requests run checks with no secrets.
 labels:
-  location: cloud
+  location: beebaby
 
 steps:
   check:
